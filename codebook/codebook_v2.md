@@ -6,12 +6,15 @@ Team: *your team number* · Version: *date*
 
 ## Category 1: *name (for example, Stance)*
 
-*One sentence on what this category captures.*
+## Category 1: Stance
 
-| Label | Definition | Decision rule | Clear example | Hard case |
-|---|---|---|---|---|
-| *Label A* | *What it means* | *When to choose it, and what to choose instead in close calls* | *Letter ID and a short quote* | *Letter ID, quote, and how you decided* |
-| *Label B* | | | | |
+| Label | Definition | Decision rule |
+|---|---|---|
+| Against | Wants to keep quarterly reports. | Any letter that asks the SEC not to adopt the rule. |
+| For | Wants the semiannual option. | Supports the rule as proposed. |
+| Mixed | Supports part of it, or only with changes. | Choose Mixed when the writer asks for a change, even if they lean one way. |
+| None | No view. | Too short or off topic. |
+
 
 ## Category 2: *name*
 
